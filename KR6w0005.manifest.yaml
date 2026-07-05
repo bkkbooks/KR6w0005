@@ -18,9 +18,9 @@ editions:
 - short: D
 assets:
   parts:
-  - {seq: 1, filename: KR6w0005_001.yaml, hash: 'sha256:a3aed5509dadb475ae236308736d690c0086371de1e2f2199d61e1c2ea05899f'}
+  - {seq: 1, filename: KR6w0005_001.yaml, hash: 'sha256:13ad9d9c39f85b0b16a7da506941b469a1762212d58c9202ebece963ea7d2c27'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6w0005_001.markers.yaml, hash: 'sha256:d208fc44c71629fbce55828a15d8e1b4cdc75966f40a442b6e69ae848d248af9'}
+  - {seq: 1, role: markers, filename: assets/KR6w0005_001.markers.yaml, hash: 'sha256:6a34dcc42de6dd80bdf2f9739eaf09022a0efdcf57311f66b78a0f491e279bef'}
 table_of_contents:
 - ref:
     seq: 1
@@ -792,7 +792,4 @@ table_of_contents:
   label: 非時入聚落嘱授文
   type: mulu
   level: 1
-hash: sha256:881e060e0231da6bf9ce8afe1174f1fe40d4a19343f575aec81a243e325a9d79
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0bf7f248e625c7ce2de7b157a5a386654c945bc187ee5eaa8154d17d38c0690e
